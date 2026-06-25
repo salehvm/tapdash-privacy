@@ -58,6 +58,6 @@ by Google. We use reasonable safeguards, but no method is 100% secure.
 We may update this policy; material changes are reflected by the “Last updated” date.
 
 ## 10. Contact
-Samofy Limited — saleh.mjdv@proton.me · https://samofy.co.uk
+Samofy Limited — support@samofy.co.uk · https://samofy.co.uk
 
 © 2026 Samofy Limited. Tap Dash.
