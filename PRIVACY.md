@@ -11,8 +11,11 @@ personal information.
   and rewarded ads. AdMob may collect your device advertising identifier (IDFA),
   approximate (coarse) location derived from your IP, and ad-interaction data to deliver
   and measure ads.
-- **Usage & diagnostics** — Aggregated, non-identifying data about game/ad performance
-  (impressions, crashes) used to keep the game working and improve it.
+- **Usage & diagnostics (Google Firebase)** — We use Firebase Analytics and Crashlytics
+  for aggregated, non-identifying performance data and crash logs (events, device model,
+  OS version) to keep the game working and improve it.
+- **Push token** — If you allow notifications, Firebase Cloud Messaging generates a device
+  push token so we can send game reminders/updates. Not linked to your identity.
 - **Game progress (on device & your iCloud)** — High score, coins, skins, boosters, and
   achievements are saved on your device and, if you are signed in to iCloud, synced via
   Apple iCloud Key-Value Storage. This lives in *your* Apple account — we cannot read it.
